@@ -1,19 +1,20 @@
 class Solution {
     public List<Integer> majorityElement(int[] nums) {
-        HashMap<Integer,Integer> map=new HashMap<>();
-         for(int i=0;i<nums.length;i++){
-            map.put(nums[i],map.getOrDefault(nums[i],0)+1);
-         }
-
+        Arrays.sort(nums);
          int n=nums.length/3;
          List<Integer> ans=new ArrayList<>();
-
-         for(int key:map.keySet()){
-            if(map.get(key)>n){
-                ans.add(key);
+         int i=0;
+        while(i<nums.length){
+            int count=1;
+            while(i<nums.length-1 && nums[i]==nums[i+1]){
+                i++;
+                count++;
             }
-         }
-
-         return ans;
+            if(count>n){
+                ans.add(nums[i]);
+            }
+            i++;
+        }
+        return ans;
     }
 }
