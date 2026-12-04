@@ -1,19 +1,12 @@
 class Solution {
     public int firstMissingPositive(int[] nums) {
-        int n=nums.length;
-        int freq[]=new int[n+1];
-
-        for(int num:nums){
-            if(num>0  && num<=n){
-                freq[num]=1;
+        Arrays.sort(nums);
+        int j=1;
+        for(int i=0;i<nums.length;i++){
+            if(nums[i]==j){
+                j++;
             }
         }
-
-        for(int i=1;i<=n;i++){
-            if(freq[i]==0){
-                return i;
-            }
-        }
-        return n+1;
+        return j;
     }
 }
