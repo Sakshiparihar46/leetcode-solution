@@ -36,6 +36,7 @@
 | [0739-daily-temperatures](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0853-car-fleet](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0853-car-fleet) |
 | [0875-koko-eating-bananas](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0881-boats-to-save-people) |
 | [0896-monotonic-array](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0896-monotonic-array) |
@@ -173,6 +174,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0145-binary-tree-postorder-traversal) |
 | [0496-next-greater-element-i](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0739-daily-temperatures) |
+| [0853-car-fleet](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0853-car-fleet) |
 | [0856-score-of-parentheses](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0856-score-of-parentheses) |
 | [0901-online-stock-span](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -183,6 +185,7 @@
 | [0042-trapping-rain-water](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0739-daily-temperatures) |
+| [0853-car-fleet](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0901-online-stock-span) |
 ## Greedy
 |  |
@@ -247,6 +250,7 @@
 | [0229-majority-element-ii](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0347-top-k-frequent-elements) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0853-car-fleet](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0853-car-fleet) |
 | [0881-boats-to-save-people](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0977-squares-of-a-sorted-array) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
