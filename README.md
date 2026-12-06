@@ -174,6 +174,7 @@
 | [0496-next-greater-element-i](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0856-score-of-parentheses) |
+| [0901-online-stock-span](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/1021-remove-outermost-parentheses) |
 ## Monotonic Stack
@@ -182,6 +183,7 @@
 | [0042-trapping-rain-water](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0901-online-stock-span) |
 ## Greedy
 |  |
 | ------- |
@@ -310,6 +312,7 @@
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0303-range-sum-query-immutable) |
+| [0901-online-stock-span](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0901-online-stock-span) |
 ## Database
 |  |
 | ------- |
@@ -345,4 +348,8 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0287-find-the-duplicate-number) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
