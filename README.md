@@ -24,6 +24,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0347-top-k-frequent-elements) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0540-single-element-in-a-sorted-array) |
@@ -173,6 +174,7 @@
 | [0042-trapping-rain-water](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0145-binary-tree-postorder-traversal) |
 | [0496-next-greater-element-i](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0853-car-fleet) |
 | [0856-score-of-parentheses](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0856-score-of-parentheses) |
@@ -184,6 +186,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0901-online-stock-span) |
