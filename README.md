@@ -42,6 +42,7 @@
 | [0881-boats-to-save-people](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0881-boats-to-save-people) |
 | [0896-monotonic-array](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0896-monotonic-array) |
 | [0904-fruit-into-baskets](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0904-fruit-into-baskets) |
+| [0907-sum-of-subarray-minimums](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0907-sum-of-subarray-minimums) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0944-delete-columns-to-make-sorted) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0977-squares-of-a-sorted-array) |
@@ -166,6 +167,7 @@
 | [0022-generate-parentheses](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [0542-01-matrix](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0542-01-matrix) |
+| [0907-sum-of-subarray-minimums](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0907-sum-of-subarray-minimums) |
 | [1162-as-far-from-land-as-possible](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/1162-as-far-from-land-as-possible) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Stack
@@ -181,6 +183,7 @@
 | [0853-car-fleet](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0853-car-fleet) |
 | [0856-score-of-parentheses](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0856-score-of-parentheses) |
 | [0901-online-stock-span](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0901-online-stock-span) |
+| [0907-sum-of-subarray-minimums](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0907-sum-of-subarray-minimums) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/1021-remove-outermost-parentheses) |
 ## Monotonic Stack
@@ -193,6 +196,7 @@
 | [0739-daily-temperatures](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0901-online-stock-span) |
+| [0907-sum-of-subarray-minimums](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0907-sum-of-subarray-minimums) |
 ## Greedy
 |  |
 | ------- |
