@@ -17,6 +17,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0041-first-missing-positive](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0042-trapping-rain-water) |
+| [0130-surrounded-regions](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0130-surrounded-regions) |
 | [0229-majority-element-ii](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0287-find-the-duplicate-number) |
@@ -238,6 +239,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0130-surrounded-regions) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0145-binary-tree-postorder-traversal) |
 | [0733-flood-fill](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0733-flood-fill) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -292,6 +294,7 @@
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0127-word-ladder) |
+| [0130-surrounded-regions](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0130-surrounded-regions) |
 | [0542-01-matrix](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0994-rotting-oranges) |
@@ -301,6 +304,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0130-surrounded-regions) |
 | [0542-01-matrix](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0994-rotting-oranges) |
@@ -367,4 +371,8 @@
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0901-online-stock-span) |
+## Union-Find
+|  |
+| ------- |
+| [0130-surrounded-regions](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0130-surrounded-regions) |
 <!---LeetCode Topics End-->
