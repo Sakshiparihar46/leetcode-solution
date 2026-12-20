@@ -251,6 +251,7 @@
 | [0417-pacific-atlantic-water-flow](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0802-find-eventual-safe-states) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/1971-find-if-path-exists-in-graph) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -315,6 +316,7 @@
 | [1091-shortest-path-in-binary-matrix](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/1162-as-far-from-land-as-possible) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/1971-find-if-path-exists-in-graph) |
 ## Matrix
 |  |
 | ------- |
@@ -390,6 +392,7 @@
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0130-surrounded-regions) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
 | ------- |
@@ -397,6 +400,7 @@
 | [0210-course-schedule-ii](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0310-minimum-height-trees) |
 | [0802-find-eventual-safe-states](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0802-find-eventual-safe-states) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/1971-find-if-path-exists-in-graph) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Topological Sort
 |  |
