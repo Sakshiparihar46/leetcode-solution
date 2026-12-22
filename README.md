@@ -106,6 +106,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -124,6 +125,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
@@ -209,6 +211,7 @@
 | [0881-boats-to-save-people](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -278,6 +281,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0977-squares-of-a-sorted-array) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/1552-magnetic-force-between-two-balls) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -368,6 +372,7 @@
 | ------- |
 | [0229-majority-element-ii](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0347-top-k-frequent-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quickselect
 |  |
 | ------- |
