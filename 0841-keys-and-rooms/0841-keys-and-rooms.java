@@ -1,12 +1,14 @@
 class Solution {
 
     public void dfs(ArrayList<ArrayList<Integer>> adj,int i,boolean[]vis){
+        if(vis[i]){
+            return;
+        }
         vis[i]=true;
         for(int neighbor:adj.get(i)){
-        if(!vis[neighbor]){
             dfs(adj,neighbor,vis);
         }
-        }
+        return;
     }
     public boolean canVisitAllRooms(List<List<Integer>> rooms) {
         ArrayList<ArrayList<Integer>> adj=new ArrayList<>();
