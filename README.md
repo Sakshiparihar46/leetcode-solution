@@ -75,6 +75,7 @@
 | ------- |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3842-toggle-light-bulbs](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -130,6 +131,7 @@
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -139,6 +141,7 @@
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3871-count-commas-in-range-ii](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3871-count-commas-in-range-ii) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
