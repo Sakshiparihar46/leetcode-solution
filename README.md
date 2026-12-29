@@ -18,6 +18,7 @@
 | [0041-first-missing-positive](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [0130-surrounded-regions](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0130-surrounded-regions) |
+| [0169-majority-element](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0283-move-zeroes) |
@@ -96,6 +97,7 @@
 | [0041-first-missing-positive](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0041-first-missing-positive) |
 | [0127-word-ladder](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0127-word-ladder) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0347-top-k-frequent-elements) |
@@ -282,6 +284,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0347-top-k-frequent-elements) |
@@ -297,6 +300,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0023-merge-k-sorted-lists) |
+| [0169-majority-element](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
 |  |
@@ -382,6 +386,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0347-top-k-frequent-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -392,6 +397,7 @@
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Sakshiparihar46/leetcode-solution/tree/master/0229-majority-element-ii) |
 ## Bit Manipulation
 |  |
