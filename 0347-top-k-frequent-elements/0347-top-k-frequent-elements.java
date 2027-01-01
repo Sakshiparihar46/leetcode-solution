@@ -4,19 +4,29 @@ class Solution {
         for (int i = 0; i < nums.length; i++) {
             map.put(nums[i], map.getOrDefault(nums[i], 0) + 1);
         }
-        PriorityQueue<Integer> pq=new PriorityQueue<>((a,b)->map.get(a)-map.get(b));
+        List<Integer>[] bucket=new ArrayList[nums.length+1];
+        for(int num:map.keySet()){
+            int freq=map.get(num);
+            if(bucket[freq]==null){
+                bucket[freq]=new ArrayList<>();
+            }
+            bucket[freq].add(num);
+        }
 
-        for(int key:map.keySet()){
-            pq.add(key);
-            if(pq.size()>k){
-                pq.poll();
+        int ans[]=new int[k];
+        int index=0;
+        for(int i=bucket.length-1;i>=0 && index<k;i--){
+            if(bucket[i]!=null){
+                for(int num:bucket[i]){
+                    ans[index++]=num;
+                    if(index==k){
+                        return ans;
+                    }
+                }
             }
         }
 
-        int[] ans=new int[k];
-        for(int i=0;i<k;i++){
-            ans[i]=pq.poll();
-        }
         return ans;
+
     }
 }
